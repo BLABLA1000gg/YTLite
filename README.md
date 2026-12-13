@@ -1,3 +1,5 @@
+> **Free build branch** — Both build workflows default to the [last free YouTube Plus package, 5.2b4](https://github.com/dayanch96/YTLite/releases/tag/v5.2b4). Select `free-5.2b4` in the Run workflow menu and leave the version and URL fields unchanged. This branch uses the v6.0.1 build scripts. Features and fixes released after 5.2b4 are unavailable.
+
 # YouTube Plus (ex. YTLite)
 A flexible enhancer for YouTube on iOS, featuring over hundred customizable options.
 
